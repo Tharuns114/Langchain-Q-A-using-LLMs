@@ -1,0 +1,11 @@
+streamlit
+nest_asyncio
+python-dotenv
+requests
+numpy
+langchain-openai
+langchain-community
+langchain-text-splitters
+PyPDF2
+rank_bm25
+beautifulsoup4
